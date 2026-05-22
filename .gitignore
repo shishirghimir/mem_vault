@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# PyInstaller artefacts
+build/
+dist/
+*.spec
+
+# Volatility 3 caches
+*.cache
+symbols/
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Dumps & forensic artefacts (never commit these)
+*.mem
+*.raw
+*.dmp
+*.lime
+*.vmem
+*.crash
+*.hpak
+
+# Local-only support files
+_wsl_build.sh
+mem_vault.py
+linkedin/
+public_repo/
